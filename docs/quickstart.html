@@ -229,16 +229,20 @@
         <div class="acc-chevron">▾</div>
       </div>
       <div class="acc-body"><div class="acc-inner">
-        <p data-i18n="s3_p1">Rechtsklick auf die Karte öffnet das Kontextmenü — darüber lassen sich Peilungen zu Landmarken oder Leuchttürmen setzen. SextantFix bietet zwei Verfahren zur Standortbestimmung über terrestrische Peilungen:</p>
+        <p data-i18n="s3_p1">Rechtsklick auf die Karte öffnet das Kontextmenü — darüber lassen sich Peilungen zu Landmarken oder Leuchttürmen setzen. SextantFix bietet zwei Verfahren zur Standortbestimmung über terrestrische Peilungen sowie eine Seitenpeilung als taktisches Hilfsmittel:</p>
 
         <p data-i18n="s3_two_title"><strong>Kreuzpeilung — Standort aus zwei Peillinien</strong></p>
-        <p data-i18n="s3_two_p">Peilobjekt anklicken, dann Richtung und Länge der Peillinie festlegen — beides wird interaktiv auf der Karte angezeigt. Für die zweite Peillinie wiederholen. Der Standort wird automatisch aus dem Schnittpunkt berechnet.</p>
+        <p data-i18n="s3_two_p">Peilobjekt anklicken, dann Richtung und Länge der Peillinie festlegen — beides wird interaktiv auf der Karte angezeigt. Für die zweite Peillinie wiederholen. Der Schnittpunkt erscheint zunächst als temporäre grüne Vorschau-Marke mit Koordinaten; ein Klick darauf bestätigt sie als dauerhafte, beobachtete Ob-Marke.</p>
         <div class="shot"><img src="screenshots/quickstart/bearing_01_two_bearings_fix.png" alt="Standort aus zwei Peillinien, Schnittpunkt als Ob-Position"></div>
 
         <p data-i18n="s3_run_title"><strong>Versegelung — Standort aus zeitversetzten Peilungen</strong></p>
         <p data-i18n="s3_run_p">Zwei Peilungen auf dasselbe Objekt setzen, mit ausreichendem Winkel dazwischen. Anschließend Kartenkurs (rechtweisend oder Kompass) und die zurückgelegte Strecke eingeben — die erste Peillinie wird entsprechend verschoben, der Standort automatisch berechnet.</p>
         <div class="shot" style="aspect-ratio:632/603; max-width:420px; margin:16px auto;"><img src="screenshots/quickstart/bearing_02_running_fix_dialog.png" alt="Eingabedialog Versegelung: Kurs und Strecke"></div>
         <div class="shot"><img src="screenshots/quickstart/bearing_03_running_fix_result.png" alt="Ergebnis der Versegelung mit verschobener Peillinie und Standort"></div>
+
+        <p data-i18n="s3_side_title"><strong>Seitenpeilung — relative Peilung zur Bugrichtung</strong></p>
+        <p data-i18n="s3_side_p">Rechtsklick auf einen beliebigen Punkt setzt die Seitenpeilung: eine Linie vom Boot zum gewählten Ziel, mit dem Winkel zwischen Bugrichtung und Ziel (Steuerbord/Backbord) live nachgeführt. Nützlich z. B. zur Kollisionsvermeidung, zur Anlage-Peilung beim Kreuzen zu einer Tonne, oder zur Abdrift-Erkennung. Rechtsklick auf die Linie öffnet ein kleines Menü zum Löschen.</p>
+        <div class="shot"><img src="screenshots/quickstart/bearing_04_side_bearing.png" alt="Seitenpeilung: relativer Winkel zwischen Bugrichtung und Zielpunkt"></div>
       </div></div>
     </div>
 
@@ -405,11 +409,13 @@ const I18N = {
     s2_diurnal_intro:"Das Verfahren nach Ralf Lampalzer berechnet den Fix nicht wie klassische Methoden als Schnittpunkt von Standlinien, sondern als beste Näherung der ortsspezifischen „Sonnenspur\" am Himmel — und umgeht damit das Problem schleifender Schnittwinkel. Dadurch ist eine zuverlässige Positionsbestimmung bereits innerhalb einer Stunde möglich, allerdings meist mit mehreren Messungen. Die Lage der Messpunkte zur Kurve macht grobe Ausreißer schon optisch erkennbar; eine genauere Qualitätsbeurteilung liefert der RMS-Wert.",
     s2_diurnal_cap:"RMS: 1,3'",
     s3_title:"Terrestrische Peilungen",
-    s3_p1:"Rechtsklick auf die Karte öffnet das Kontextmenü — darüber lassen sich Peilungen zu Landmarken oder Leuchttürmen setzen. SextantFix bietet zwei Verfahren zur Standortbestimmung über terrestrische Peilungen:",
+    s3_p1:"Rechtsklick auf die Karte öffnet das Kontextmenü — darüber lassen sich Peilungen zu Landmarken oder Leuchttürmen setzen. SextantFix bietet zwei Verfahren zur Standortbestimmung über terrestrische Peilungen sowie eine Seitenpeilung als taktisches Hilfsmittel:",
     s3_two_title:"Kreuzpeilung — Standort aus zwei Peillinien",
-    s3_two_p:"Peilobjekt anklicken, dann Richtung und Länge der Peillinie festlegen — beides wird interaktiv auf der Karte angezeigt. Für die zweite Peillinie wiederholen. Der Standort wird automatisch aus dem Schnittpunkt berechnet.",
+    s3_two_p:"Peilobjekt anklicken, dann Richtung und Länge der Peillinie festlegen — beides wird interaktiv auf der Karte angezeigt. Für die zweite Peillinie wiederholen. Der Schnittpunkt erscheint zunächst als temporäre grüne Vorschau-Marke mit Koordinaten; ein Klick darauf bestätigt sie als dauerhafte, beobachtete Ob-Marke.",
     s3_run_title:"Versegelung — Standort aus zeitversetzten Peilungen",
     s3_run_p:"Zwei Peilungen auf dasselbe Objekt setzen, mit ausreichendem Winkel dazwischen. Anschließend Kartenkurs (rechtweisend oder Kompass) und die zurückgelegte Strecke eingeben — die erste Peillinie wird entsprechend verschoben, der Standort automatisch berechnet.",
+    s3_side_title:"Seitenpeilung — relative Peilung zur Bugrichtung",
+    s3_side_p:"Rechtsklick auf einen beliebigen Punkt setzt die Seitenpeilung: eine Linie vom Boot zum gewählten Ziel, mit dem Winkel zwischen Bugrichtung und Ziel (Steuerbord/Backbord) live nachgeführt. Nützlich z. B. zur Kollisionsvermeidung, zur Anlage-Peilung beim Kreuzen zu einer Tonne, oder zur Abdrift-Erkennung. Rechtsklick auf die Linie öffnet ein kleines Menü zum Löschen.",
     s4_title:"qtVlm & SextantFix",
     s4_intro:"qtVlm spielt für SextantFix eine zentrale Rolle: Die App verzichtet bewusst auf ein eigenes, sehr aufwändiges Routen- und Wetterprogramm und verlässt sich stattdessen auf qtVlm — SextantFix übergibt dafür immer nur die aktuelle Position, den Rest erledigt qtVlm wie gewohnt.",
     s4_workflow_intro:"Vorgeschlagener Workflow in der Zusammenarbeit mit qtVlm:",
@@ -491,11 +497,13 @@ const I18N = {
     s2_diurnal_intro:"The method by Ralf Lampalzer doesn't compute the fix as an intersection of lines of position like classic methods — instead it finds the best match to the location-specific \"sun track\" across the sky, sidestepping the problem of shallow crossing angles. That makes a reliable position possible within a single hour, typically at the cost of needing several sights. How closely the sight points sit to the curve already shows gross outliers visually; the RMS value gives a more precise quality measure.",
     s2_diurnal_cap:"RMS: 1.3'",
     s3_title:"Terrestrial bearings",
-    s3_p1:"Right-click the chart to open the context menu — set bearings to landmarks or lighthouses from there. SextantFix offers two methods for a position fix from terrestrial bearings:",
+    s3_p1:"Right-click the chart to open the context menu — set bearings to landmarks or lighthouses from there. SextantFix offers two methods for a position fix from terrestrial bearings, plus a side bearing as a tactical aid:",
     s3_two_title:"Cross bearing — fix from two bearing lines",
-    s3_two_p:"Click the landmark, then set the direction and length of the bearing line — both shown interactively on the chart. Repeat for the second bearing line. The fix is calculated automatically from the intersection.",
+    s3_two_p:"Click the landmark, then set the direction and length of the bearing line — both shown interactively on the chart. Repeat for the second bearing line. The intersection first appears as a temporary green preview marker with coordinates; clicking it confirms it as a permanent, observed Ob mark.",
     s3_run_title:"Running fix — position from bearings taken at different times",
     s3_run_p:"Take two bearings on the same object, with a sufficient angle between them. Then enter the course made good (true or compass) and the distance run — the first bearing line is shifted accordingly, and the fix is calculated automatically.",
+    s3_side_title:"Side bearing — relative bearing to your heading",
+    s3_side_p:"Right-clicking any point sets the side bearing: a line from the boat to the chosen target, with the angle between your heading and the target (starboard/port) tracked live. Useful for e.g. collision avoidance, determining the layline while beating to a mark, or detecting drift. Right-click the line to open a small menu for deleting it.",
     s4_title:"qtVlm & SextantFix",
     s4_intro:"qtVlm plays a central role for SextantFix: the app deliberately does without its own, very elaborate routing and weather program and relies on qtVlm instead — SextantFix only ever hands over the current position, qtVlm handles the rest as usual.",
     s4_workflow_intro:"Suggested workflow when working with qtVlm:",
@@ -577,11 +585,13 @@ const I18N = {
     s2_diurnal_intro:"La méthode de Ralf Lampalzer ne calcule pas le point comme l'intersection de droites de hauteur, comme les méthodes classiques, mais comme la meilleure approximation de la « trace solaire » propre au lieu dans le ciel — évitant ainsi le problème des angles d'intersection trop fermés. Une position fiable devient ainsi possible en moins d'une heure, au prix, en général, de plusieurs mesures. La position des points de mesure par rapport à la courbe rend déjà visibles d'éventuelles valeurs aberrantes grossières ; le RMS permet une évaluation plus précise de la qualité.",
     s2_diurnal_cap:"RMS : 1,3'",
     s3_title:"Relèvements terrestres",
-    s3_p1:"Un clic droit sur la carte ouvre le menu contextuel — vous pouvez y définir des relèvements vers des amers ou des phares. SextantFix propose deux méthodes pour déterminer un point à partir de relèvements terrestres :",
+    s3_p1:"Un clic droit sur la carte ouvre le menu contextuel — vous pouvez y définir des relèvements vers des amers ou des phares. SextantFix propose deux méthodes pour déterminer un point à partir de relèvements terrestres, ainsi qu'un relèvement latéral comme aide tactique :",
     s3_two_title:"Point par recoupement — position à partir de deux droites de relèvement",
-    s3_two_p:"Cliquez sur l'amer, puis définissez la direction et la longueur de la droite de relèvement — les deux sont affichées de façon interactive sur la carte. Répétez pour la deuxième droite de relèvement. Le point est calculé automatiquement à partir de l'intersection.",
+    s3_two_p:"Cliquez sur l'amer, puis définissez la direction et la longueur de la droite de relèvement — les deux sont affichées de façon interactive sur la carte. Répétez pour la deuxième droite de relèvement. L'intersection apparaît d'abord comme une marque de prévisualisation verte temporaire avec ses coordonnées ; un clic dessus la confirme en marque Ob permanente, observée.",
     s3_run_title:"Point courant — position à partir de relèvements décalés dans le temps",
     s3_run_p:"Prenez deux relèvements sur le même objet, avec un angle suffisant entre eux. Saisissez ensuite le cap suivi (vrai ou compas) et la distance parcourue — la première droite de relèvement est déplacée en conséquence, et le point est calculé automatiquement.",
+    s3_side_title:"Relèvement latéral — relèvement relatif par rapport au cap",
+    s3_side_p:"Un clic droit sur un point quelconque définit le relèvement latéral : une ligne du bateau vers la cible choisie, avec l'angle entre votre cap et la cible (tribord/bâbord) suivi en continu. Utile par exemple pour éviter les collisions, déterminer la layline au près vers une bouée, ou détecter la dérive. Un clic droit sur la ligne ouvre un petit menu pour la supprimer.",
     s4_title:"qtVlm & SextantFix",
     s4_intro:"qtVlm joue un rôle central pour SextantFix : l'application renonce délibérément à son propre programme de routage et météo, très coûteux à développer, et s'appuie à la place sur qtVlm — SextantFix ne transmet toujours que la position actuelle, qtVlm s'occupe du reste comme d'habitude.",
     s4_workflow_intro:"Workflow proposé pour travailler avec qtVlm :",
