@@ -85,6 +85,10 @@
   .foot-copy{ font-family:var(--mono); font-size:.74rem; color:var(--ink-dim); letter-spacing:.5px; text-align:center; }
 
   @media(max-width:700px){ .zones{ grid-template-columns:1fr; } .shot-row{ grid-template-columns:1fr; } }
+  .install-sub{font-size:1.05rem;color:var(--cyan);margin:24px 0 10px;}
+  .download-guide{margin:16px 0;}
+  .download-guide img{display:block;width:100%;height:auto;border-radius:8px;}
+  .download-guide figcaption{font-size:.8rem;color:var(--ink-dim);margin-top:8px;}
 </style>
 </head>
 <body>
@@ -130,6 +134,11 @@
       </div>
       <div class="acc-body"><div class="acc-inner">
 
+        <h3 class="install-sub" data-i18n="s1_dl_title">A – Download und Browserwarnungen</h3>
+        <p data-i18n="s1_dl_intro">Beim Download kann der Browser (hier Microsoft Edge) eine Warnung wegen geringer Download-Reputation anzeigen. Falls du die Datei aus der offiziellen SextantFix-Quelle bezogen hast und es sich ausschließlich um eine Reputationswarnung handelt, zeigt die Abbildung die möglichen Schritte.</p>
+        <div class="note" data-i18n="s1_dl_safety">Bei einer konkreten Schadsoftwarewarnung oder unklarer Herkunft nicht fortfahren. Eine Reputationswarnung ist kein Nachweis der Sicherheit. Schutzfunktionen nicht deaktivieren.</div>
+        <figure class="download-guide"><img id="download-guide-image" src="screenshots/quickstart/install_download_de.jpg" alt="KI-Nachbildung, kein Original-Screenshot. Darstellung und Schaltflächen können je nach Browserversion abweichen."><figcaption data-i18n="s1_dl_caption">KI-Nachbildung, kein Original-Screenshot. Darstellung und Schaltflächen können je nach Browserversion abweichen.</figcaption></figure>
+        <h3 class="install-sub" data-i18n="s1_win_title">B – Windows-SmartScreen beim Ausführen</h3>
         <p data-i18n="s1_p0"><strong data-i18n="s1_p0_strong">Warum ein Windows-Warnfenster erscheinen kann:</strong> SextantFix ist kostenlose Software eines einzelnen Entwicklers, nicht mit einem teuren, kommerziellen Zertifikat signiert. Windows kennt den Herausgeber deshalb nicht und zeigt sicherheitshalber eine Warnung — das bedeutet nicht, dass etwas mit dem Programm nicht stimmt, nur dass es (noch) nicht weit genug verbreitet ist, um Windows bekannt zu sein. Ob die Warnung überhaupt erscheint, hängt von den Smart-App-Control-Einstellungen deines Systems ab.</p>
 
         <div class="shot"><img src="screenshots/quickstart/install_01_smartscreen_warning.jpg" alt="Windows SmartScreen Warnfenster"></div>
@@ -138,6 +147,7 @@
         <div class="shot"><img src="screenshots/quickstart/install_02_smartscreen_details.jpg" alt="Windows SmartScreen Warnfenster mit Details und Trotzdem-ausführen-Button"></div>
         <p data-i18n="s1_p2">Jetzt <code data-i18n="s1_link2">Trotzdem ausführen</code> wählen, um mit der Installation fortzufahren.</p>
 
+        <h3 class="install-sub" data-i18n="s1_setup_title">C – Installation und erster Start</h3>
         <div class="shot"><img src="screenshots/quickstart/install_03_wizard_welcome.jpg" alt="Installationsassistent Willkommensbildschirm"></div>
         <p data-i18n="s1_p3">Der Installationsassistent führt danach durch die eigentliche Installation.</p>
 
@@ -356,6 +366,12 @@ window.addEventListener('DOMContentLoaded', ()=>{
 
 const I18N = {
   de:{
+    s1_dl_title:"A – Download und Browserwarnungen",
+    s1_dl_intro:"Beim Download kann der Browser (hier Microsoft Edge) eine Warnung wegen geringer Download-Reputation anzeigen. Falls du die Datei aus der offiziellen SextantFix-Quelle bezogen hast und es sich ausschließlich um eine Reputationswarnung handelt, zeigt die Abbildung die möglichen Schritte.",
+    s1_dl_caption:"KI-Nachbildung, kein Original-Screenshot. Darstellung und Schaltflächen können je nach Browserversion abweichen.",
+    s1_dl_safety:"Bei einer konkreten Schadsoftwarewarnung oder unklarer Herkunft nicht fortfahren. Eine Reputationswarnung ist kein Nachweis der Sicherheit. Schutzfunktionen nicht deaktivieren.",
+    s1_win_title:"B – Windows-SmartScreen beim Ausführen",
+    s1_setup_title:"C – Installation und erster Start",
     back:"Zurück zu Tutorials",
     ph_eyebrow:"Kurzanleitung im Detail",ph_h1:"Jede Position, Schritt für Schritt.",
     ph_p:"Auf einen Punkt klicken, um ihn aufzuklappen — mit Beispielbildern und Erklärungen.",
@@ -444,6 +460,12 @@ const I18N = {
     s5_meteo_p2:"Je nach Karte lässt sich zusätzlich die Windstärke durch Messung des Isobarenabstands abschätzen (nach Burch).",
   },
   en:{
+    s1_dl_title:"A – Download and browser warnings",
+    s1_dl_intro:"The browser (Microsoft Edge in this example) may display a download reputation warning. If you obtained the file from the official SextantFix source and the warning concerns reputation only, the illustration shows the possible steps.",
+    s1_dl_caption:"AI-generated illustration, not an original screenshot. Appearance and buttons may vary by browser version.",
+    s1_dl_safety:"Do not proceed if malware is specifically detected or the source is uncertain. A reputation warning is not proof of safety. Do not disable security features.",
+    s1_win_title:"B – Windows SmartScreen when launching",
+    s1_setup_title:"C – Installation and first launch",
     back:"Back to Tutorials",
     ph_eyebrow:"Quick Start in Detail",ph_h1:"Every step, in depth.",
     ph_p:"Click any item to expand it — with example screenshots and explanations.",
@@ -532,6 +554,12 @@ const I18N = {
     s5_meteo_p2:"Depending on the chart, wind strength can additionally be estimated by measuring the distance between isobars (per Burch).",
   },
   fr:{
+    s1_dl_title:"A – Téléchargement et avertissements du navigateur",
+    s1_dl_intro:"Le navigateur (Microsoft Edge dans cet exemple) peut afficher un avertissement de réputation. Si le fichier provient de la source officielle de SextantFix et que seul un avertissement de réputation apparaît, cette illustration présente les étapes possibles.",
+    s1_dl_caption:"Illustration générée par IA, non issue d’une capture d’écran originale. L’apparence et les boutons peuvent varier selon la version du navigateur.",
+    s1_dl_safety:"Ne poursuivez pas en cas de détection de logiciel malveillant ou de provenance incertaine. Un avertissement de réputation ne garantit pas la sécurité. Ne désactivez pas les protections.",
+    s1_win_title:"B – Windows SmartScreen au lancement",
+    s1_setup_title:"C – Installation et premier lancement",
     back:"Retour aux tutoriels",
     ph_eyebrow:"Démarrage rapide en détail",ph_h1:"Chaque étape, en détail.",
     ph_p:"Cliquez sur un point pour le déplier — avec captures d'écran et explications.",
@@ -620,14 +648,25 @@ const I18N = {
     s5_meteo_p2:"Selon la carte, la force du vent peut en plus être estimée en mesurant l'écart entre les isobares (méthode Burch).",
   }
 };
+function refreshOpenHeight(){
+  document.querySelectorAll(".acc-item.open .acc-body").forEach(body=>body.style.maxHeight=body.scrollHeight+"px");
+}
+document.getElementById("download-guide-image").addEventListener("load",refreshOpenHeight);
+window.addEventListener("resize",refreshOpenHeight);
 function setLang(lang){
   const d=I18N[lang]||I18N.de;
   document.documentElement.lang=lang;
+  const guide=document.getElementById('download-guide-image');
+  if(guide){
+    guide.src='screenshots/quickstart/install_download_'+(['de','en','fr'].includes(lang)?lang:'de')+'.jpg';
+    guide.alt=d.s1_dl_caption;
+  }
   document.querySelectorAll('[data-i18n]').forEach(el=>{
     const k=el.getAttribute('data-i18n');
     if(d[k]!==undefined) el.textContent=d[k];
   });
   document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.getAttribute('data-lang')===lang));
+  refreshOpenHeight();
   try{ localStorage.setItem('sextantfix_lang', lang); }catch(e){}
 }
 document.querySelectorAll('.lang button').forEach(btn=>btn.addEventListener('click',()=>setLang(btn.getAttribute('data-lang'))));
