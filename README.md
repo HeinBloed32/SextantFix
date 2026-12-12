@@ -20,6 +20,16 @@ SextantFix ist ein Werkzeug zur astronomischen Navigation (Tagbogenverfahren und
 
 Eine ausführlichere Anleitung liegt dem heruntergeladenen Paket bei.
 
+Entwickelt von Uli Barkow mit Unterstützung von Claude (Anthropic) und ChatGPT (OpenAI), 2025–2026.
+
+### Fremdlizenzen und Datenquellen
+
+Die vorläufige Dokumentation der Fremdlizenzen und Datenquellen wird laufend ergänzt.
+
+- [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)
+- [DATA_SOURCES.txt](DATA_SOURCES.txt)
+- [SextantFix_Third_Party_Licenses.zip](https://github.com/heinbloed32/SextantFix/releases/latest/download/SextantFix_Third_Party_Licenses.zip)
+
 ### macOS
 
 Für macOS gibt es derzeit **keine offiziell unterstützte Version**, da sie nicht regelmäßig getestet werden kann. Auf Apple-Silicon-Macs (M1/M2/M3/M4) ist eine `.dmg` auf Anfrage erhältlich. Intel-Macs werden nicht unterstützt.
@@ -40,6 +50,16 @@ SextantFix is a tool for celestial navigation (Tagbogen method and St. Hilaire i
 
 A more detailed guide is included in the downloaded package.
 
+Developed by Uli Barkow with assistance from Claude (Anthropic) and ChatGPT (OpenAI), 2025–2026.
+
+### Third-party licenses and data sources
+
+The preliminary third-party license and data source documentation is being updated.
+
+- [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)
+- [DATA_SOURCES.txt](DATA_SOURCES.txt)
+- [SextantFix_Third_Party_Licenses.zip](https://github.com/heinbloed32/SextantFix/releases/latest/download/SextantFix_Third_Party_Licenses.zip)
+
 ### macOS
 
 There is currently **no officially supported macOS version**, as it cannot be tested regularly. A `.dmg` is available on request for Apple Silicon Macs (M1/M2/M3/M4). Intel Macs are not supported.
@@ -59,6 +79,16 @@ SextantFix est un outil de navigation astronomique (méthode Tagbogen et méthod
 **Si votre système affiche tout de même un avertissement :** selon la version de Windows et les paramètres de sécurité, une alerte SmartScreen peut occasionnellement apparaître. Dans ce cas, cliquez sur **« Informations complémentaires » → « Exécuter quand même »**. Si le fichier reste bloqué (par exemple parce que *Smart App Control* est actif et ne propose pas d'option « Exécuter quand même »), il suffit généralement de faire un clic droit sur `SextantFix_Installer.exe` → **Propriétés** → dans l'onglet *Général*, cochez la case **« Débloquer »** → **OK**, puis de relancer le fichier. Si cela ne suffit toujours pas, vous pouvez désactiver temporairement *Smart App Control* dans *Paramètres → Confidentialité et sécurité → Sécurité Windows → Contrôle des applications et du navigateur → Paramètres de Smart App Control*, lancer l'installateur, puis la réactiver.
 
 Un guide plus détaillé est inclus dans le paquet téléchargé.
+
+Développé par Uli Barkow avec l’aide de Claude (Anthropic) et ChatGPT (OpenAI), 2025–2026.
+
+### Licences tierces et sources de données
+
+La documentation provisoire des licences tierces et des sources de données est en cours de mise à jour.
+
+- [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)
+- [DATA_SOURCES.txt](DATA_SOURCES.txt)
+- [SextantFix_Third_Party_Licenses.zip](https://github.com/heinbloed32/SextantFix/releases/latest/download/SextantFix_Third_Party_Licenses.zip)
 
 ### macOS
 
