@@ -1,0 +1,14 @@
+DATA SOURCES — PRELIMINARY PUBLIC DOCUMENTATION
+
+This documentation is a partial record of the audited development build, not a certification of compliance or a verified inventory of earlier releases. Additional notices and permissions remain under review.
+
+DE421: JPL planetary ephemeris, data/de421.bsp; exact distribution terms and source to confirm.
+WMM 2020/2025: NOAA/BGS magnetic models, distributed through pygeomag; original model notices to confirm.
+Skyfield 1.54: packaged IERS, delta-T, nutation and constellation arrays; upstream data provenance to confirm; test BSP files also shipped.
+Natural Earth: backend downloads ne_110m_land, ne_50m_land or ne_10m_land GeoJSON from nvkelso/natural-earth-vector; stored as gshhs.geojson, not actual GSHHS. Verify actual cached file provenance. https://www.naturalearthdata.com/about/terms-of-use/
+OSM raster tiles: https://operations.osmfoundation.org/policies/tiles/ — no offline prefetch/bulk downloads from public servers. Attribution, URL, caching and identification must comply.
+OpenSeaMap, OpenTopoMap, CARTO, Esri: separate service terms and visible attribution required; not yet verified.
+Open-Meteo, NOAA/NWS, DWD, Brazilian Navy: external weather sources; check terms for each endpoint and data product.
+Google Earth/KML, Windy, Stellarium, Sailaway: external integrations/links; no blanket redistribution permission inferred.
+constellations.js: approximate J2000 coordinates, not IAU boundaries; coordinates were taken from an external source whose identity and terms remain unverified.
+Navhub: gannet.csv is a Sailaway example polar file according to the project author; redistribution permission remains to be confirmed. Other boat polars are imported by users. Earlier audited builds also contained Standard_Monohull_44.csv; its status in published releases is unverified.
