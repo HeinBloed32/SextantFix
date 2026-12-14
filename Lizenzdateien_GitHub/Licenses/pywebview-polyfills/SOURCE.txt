@@ -1,0 +1,5 @@
+MIT texts reconstructed from explicit headers in supplied files and standard MIT wording. Not byte-verified upstream license files.
+Native Promise Only: http://getify.mit-license.org
+Symbol ES6: https://github.com/rousan/symbol-es6
+Unmarked CustomEvent, EventTarget and Array.isArray snippets: provenance unresolved.
+polyfill.js SHA256: 481a08f5337a770acf49b38c2f58dd0c95f92bf9dbd92bf82b596836ea343ab5

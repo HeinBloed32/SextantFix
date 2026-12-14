@@ -1,0 +1,13 @@
+﻿r-efi 5.2.0
+Repository: https://github.com/r-efi/r-efi
+Commit: db87f6c8c6346d66750b5bda6befebafa0dc0c4c
+
+Declared license:
+MIT OR Apache-2.0 OR LGPL-2.1-or-later
+
+Selected license option: MIT
+
+See AUTHORS for original author information.
+The MIT text is the standard SPDX license text.
+No separate upstream copyright notice was located.
+Actual inclusion in the Windows binary is unverified.

@@ -1,0 +1,6 @@
+RELEASE REVIEW — 2026-12-14 — NOT A CLEARANCE
+Baseline: B_Abschlusspruefung_20261214_125052.zip; subsequent manual API-core removal and successful local test reported by author. Final build not yet audited.
+Regular VC runtime provenance, libffi and OpenBLAS provenance documented. NumPy-specific MSVC DLL RECORD verified; redistribution authorization remains unresolved. Do not publish a new binary until resolved. GCC exception eligibility remains conditional.
+API-core exclusion now present in active spec per author; verify next build. Windows 10/11 x64 only; test clean Windows installation.
+Remaining review: Python.NET System assemblies and WebView2 binary coverage/source instructions; Pillow bundled codec correspondence; exact proxy_tools historical license and unmarked IE snippets; polar and constellation provenance, ephemeris/model notices and external service terms (DATA_SOURCES.txt). Obtain permission or remove/replace unverified bundled content before release. No claim of comprehensive legal clearance.
+GRIB area selection and seam issue: verify resolution before release.

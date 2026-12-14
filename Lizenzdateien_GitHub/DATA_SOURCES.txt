@@ -1,0 +1,27 @@
+DATA SOURCES — PRELIMINARY PUBLIC DOCUMENTATION
+
+This documentation is a partial record of the audited development build, not a certification of compliance or a verified inventory of earlier releases. Additional notices and permissions remain under review.
+
+DE421: JPL planetary ephemeris, data/de421.bsp; exact distribution terms and source to confirm.
+WMM 2020/2025: NOAA/BGS magnetic models, distributed through pygeomag; original model notices to confirm.
+Skyfield 1.54: packaged IERS, delta-T, nutation and constellation arrays; upstream data provenance to confirm; no Skyfield test BSP files appear in the audited inventory.
+Natural Earth: backend downloads ne_110m_land, ne_50m_land or ne_10m_land GeoJSON from nvkelso/natural-earth-vector; stored as gshhs.geojson, not actual GSHHS. Verify actual cached file provenance. https://www.naturalearthdata.com/about/terms-of-use/
+OSM raster tiles: https://operations.osmfoundation.org/policies/tiles/ — no offline prefetch/bulk downloads from public servers. Attribution, URL, caching and identification must comply.
+OpenStreetMap underlying geodata: Open Database License (ODbL) 1.0; attribution: © OpenStreetMap contributors. https://www.openstreetmap.org/copyright
+
+OpenSeaMap offline charts (raster MBTiles): users download pre-generated regional packages directly from the provider and import them locally. SextantFix does not distribute these packages with its installer or bulk-download individual online tiles. Download directory:
+https://ftp2.gwdg.de/pub/misc/openstreetmap/openseamap/charts/mbtiles/
+OpenSeaMap publishes its map tiles under CC BY-SA 2.0 and underlying OSM data under ODbL 1.0; confirm the applicable notices and terms for the specific MBTiles packages before release.
+https://www.openseamap.org/
+https://creativecommons.org/licenses/by-sa/2.0/
+Preserve provider attribution and license notices. SextantFix may enlarge lower-resolution raster tiles for display when native zoom levels are unavailable; this does not add chart detail.
+
+Other imported MBTiles: the applicable source, license and attribution depend on the individual package. Import support does not imply redistribution permission.
+
+OpenSeaMap online seamarks and OpenTopoMap: separate service terms and visible attribution required; not yet fully verified. Online seamarks are optional and require internet access. CARTO and Esri layers were removed in phase 5.
+OSM online tiles use https://tile.openstreetmap.org/{z}/{x}/{y}.png. Phase 6 configures persistent WebView2 HTTP caching and an application-specific user agent identifying SextantFix and its GitHub repository. Normal HTTP caching is not offline bulk downloading. Runtime behavior was checked in the development environment; final distribution verification remains pending. Supported platforms: Windows 10 and 11 x64.
+Natural Earth data are published in the public domain; see the terms linked above. Offline charts are supplementary and not a substitute for official nautical charts.
+Open-Meteo, NOAA/NWS, DWD, Brazilian Navy: external weather sources; check terms for each endpoint and data product.
+Google Earth/KML, Windy, Stellarium, Sailaway: external integrations/links; no blanket redistribution permission inferred.
+constellations.js: approximate J2000 coordinates, not IAU boundaries; coordinates were taken from an external source whose identity and terms remain unverified.
+Navhub: the audited distribution contains gannet.pol, Pen_duick.pol, Sailaway_38er.pol and Standard_Monohull_44.csv. Redistribution rights and provenance remain unverified. The author intends to request confirmation from Sailaway for Sailaway-derived files; permission has not been documented. User-imported polars are separate.

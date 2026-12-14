@@ -1,0 +1,9 @@
+SOURCE AVAILABILITY — 2026-12-14
+Certifi 2026.6.17 (MPL-2.0): exact source archive retained at ThirdParty_Sources/Certifi/certifi-2026.6.17.tar.gz in the project tree. Upstream: https://pypi.org/project/certifi/2026.6.17/#files
+Publish the archive with the release and verify public access. SHA256: 024c88eeec92ca068db80f02b8b07c9cef7b9fe261d1d535abfd5abd6f6af432
+PyInstaller 6.21.0: https://pypi.org/project/pyinstaller/6.21.0/#files
+Build-only PyInstaller and altgraph modules were excluded in the last audited build; retain bootloader exception and runtime hook notices. Verify final PYZ.
+NumPy 2.4.6: https://pypi.org/project/numpy/2.4.6/#files
+OpenBLAS 0.3.31.188.0: exact original wheel DLL matched; see Licenses/OpenBLAS-0.3.31.188.0/PROVENANCE.txt. GCC runtime exception applicability remains conditional on eligible compilation; no independent verification of that condition. No claim that an upstream binary wheel constitutes corresponding source.
+Microsoft WebView2: retain SDK LICENSE and NOTICE; review source-access instructions and binary coverage.
+Retain existing Pydantic Rust source archives and notices. This index does not supersede component-specific source obligations.

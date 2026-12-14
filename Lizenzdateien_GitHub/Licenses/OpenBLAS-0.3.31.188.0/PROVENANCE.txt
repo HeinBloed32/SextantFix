@@ -1,0 +1,9 @@
+Original wheel: scipy_openblas64-0.3.31.188.0-py3-none-win_amd64.whl
+Wheel SHA256: 4958b7fb8dcc5b8312652764acc762f42e7f1cc7269fe5a561b0635ffd1a8601
+Original DLL and distributed DLL SHA256 (identical): 63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080
+Distributed filename: libscipy_openblas64_-63c857e738469261263c764a36be9436.dll
+Upstream: https://pypi.org/project/scipy-openblas64/0.3.31.188.0/
+Build project: https://github.com/MacPython/openblas-libs
+OpenBLAS: https://github.com/OpenMathLib/OpenBLAS/
+GCC exception FAQ: https://www.gnu.org/licenses/gcc-exception-3.1-faq.html
+The upstream license identifies statically linked GCC runtime code. Section 1 of the exception permits eligible combinations with independent modules under their own terms. Exact build eligibility has not been independently verified; this record is not a certification. No separate GCC runtime source archive is included.

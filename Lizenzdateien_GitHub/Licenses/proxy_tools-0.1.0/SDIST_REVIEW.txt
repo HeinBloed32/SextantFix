@@ -1,0 +1,2 @@
+Version 0.1.0 sdist source header states BSD, metadata MIT; no LICENSE in archive. Retain B1 upstream license, exact historical revision not established.
+SHA256: ccb3751f529c047e2d8a58440d86b205303cf0fe8146f784d1cbcd94f0a28010

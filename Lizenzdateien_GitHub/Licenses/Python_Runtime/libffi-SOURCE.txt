@@ -1,0 +1,4 @@
+libffi 3.4.4 (version attribution based on Filter Python_Externals.props and matching inventory hashes).
+SHA256: EFF52743773EB550FCC6CE3EFC37C85724502233B6B002A35496D828BD7B280A
+License reproduced from the existing CPython runtime license collection.
+Upstream project: https://github.com/libffi/libffi

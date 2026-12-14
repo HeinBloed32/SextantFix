@@ -1,0 +1,4 @@
+certifi 2026.6.17, MPL 2.0
+Source distribution: https://pypi.org/project/certifi/2026.6.17/#files
+Local source archive: ThirdParty_Sources/Certifi/certifi-2026.6.17.tar.gz
+SHA256: 024c88eeec92ca068db80f02b8b07c9cef7b9fe261d1d535abfd5abd6f6af432

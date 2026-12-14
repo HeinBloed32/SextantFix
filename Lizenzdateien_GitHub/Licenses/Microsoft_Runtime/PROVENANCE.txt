@@ -1,0 +1,9 @@
+MICROSOFT RUNTIME PROVENANCE — 2026-12-14
+NumPy 2.4.6 bundled file: msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll
+SHA256: a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde
+RECORD entry: numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll,sha256=pMIim9wqKmMKzcCVtNhgCOXD47x3cxdDVPPaT1vrnN4,575056
+The uploaded binary matches the NumPy RECORD. This establishes package consistency, not independent Microsoft redistribution permission. Version 14.40.33810.0, original filename msvcp140.dll, signature reported valid in Windows audit. Retain unchanged for local testing only until permission is resolved.
+Regular VC runtime: version 14.52.37029.0, audited local x64 VC145 Redistributable. See local build provenance CSV and Native.csv. Microsoft terms: https://learn.microsoft.com/en-us/cpp/windows/redistributing-visual-cpp-files
+"\_internal\MSVCP140.dll","14.52.37029.0","14.52.37029.0","Microsoft Corporation","© Microsoft Corporation. All rights reserved.","msvcp140.dll","Valid","59D325227321D52B9A523EA401CE6787A5D59F78229A0FF3A6F124E5D3445685"
+"\_internal\VCRUNTIME140.dll","14.52.37029.0","14.52.37029.0","Microsoft Corporation","© Microsoft Corporation. All rights reserved.","vcruntime140.dll","Valid","EB1EE979BF02324712346E5BDBFC59C785388BC50D18CC2688AAE4B0734915A0"
+"\_internal\VCRUNTIME140_1.dll","14.52.37029.0","14.52.37029.0","Microsoft Corporation","© Microsoft Corporation. All rights reserved.","vcruntime140_1.dll","Valid","A14B4A42A2C6DF04D6D53A8340816023D953406F7F3D94996C7CAB30C414FF63"
